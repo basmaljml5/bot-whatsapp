@@ -1,0 +1,25 @@
+{
+  "name": "whatsapp-story-bot",
+  "version": "1.0.0",
+  "description": "بوت تفاعل الستوري على واتساب",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "keywords": ["whatsapp", "bot", "story"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.2.18",
+    "express": "^4.18.2",
+    "socket.io": "^4.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
